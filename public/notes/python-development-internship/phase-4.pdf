@@ -1,0 +1,106 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1851 >>
+stream
+BT
+/F2 10 Tf
+1 0 0 1 54 780 Tm
+(INTERNNOVA OPEN EDUCATIONAL NOTES) Tj
+/F2 15 Tf
+1 0 0 1 54 764 Tm
+(Python Development Internship - Phase 4: Capstone Final Project & Deployment) Tj
+/F2 11 Tf
+1 0 0 1 54 733 Tm
+(Phase Focus: Automation) Tj
+/F1 10 Tf
+1 0 0 1 54 716 Tm
+(Watch either Hindi OR English curated lecture, study these notes, and submit) Tj
+/F1 10 Tf
+1 0 0 1 54 700 Tm
+(your GitHub repo.) Tj
+/F2 13 Tf
+1 0 0 1 54 672 Tm
+(1. Core Learning Objectives) Tj
+/F1 11 Tf
+1 0 0 1 54 653 Tm
+(- Master the core concepts and patterns of Automation in Python Development) Tj
+/F1 11 Tf
+1 0 0 1 54 636 Tm
+(Internship.) Tj
+/F1 11 Tf
+1 0 0 1 54 619 Tm
+(- Configure a clean, reproducible local development environment.) Tj
+/F1 11 Tf
+1 0 0 1 54 602 Tm
+(- Apply modular architecture, validation, and clean documentation.) Tj
+/F2 13 Tf
+1 0 0 1 54 573 Tm
+(2. Curated Video References) Tj
+/F1 10 Tf
+1 0 0 1 54 554 Tm
+(- English: Python full course | javascript full course | code with harry |) Tj
+/F1 10 Tf
+1 0 0 1 54 538 Tm
+(#coding #shorts #shortsvideo \(Spartan Playzz\)) Tj
+/F1 10 Tf
+1 0 0 1 54 522 Tm
+(https://www.youtube.com/watch?v=XKYMGepj7Y8) Tj
+/F1 10 Tf
+1 0 0 1 54 506 Tm
+(- Hindi: Lecture 2 : Strings & Conditional Statements | Python Full Course) Tj
+/F1 10 Tf
+1 0 0 1 54 490 Tm
+(\(Shradha Khapra\)) Tj
+/F1 10 Tf
+1 0 0 1 54 474 Tm
+(https://www.youtube.com/watch?v=lIId8IDP6TU) Tj
+/F2 13 Tf
+1 0 0 1 54 446 Tm
+(3. Phase 4 Project Deliverable) Tj
+/F1 11 Tf
+1 0 0 1 54 427 Tm
+(- Build a working Automation project and push to a public GitHub repository with) Tj
+/F1 11 Tf
+1 0 0 1 54 410 Tm
+(README.md.) Tj
+/F1 11 Tf
+1 0 0 1 54 393 Tm
+(- Submit your GitHub URL in the InternNova User Portal to unlock your) Tj
+/F1 11 Tf
+1 0 0 1 54 376 Tm
+(Certificate.) Tj
+/F1 9 Tf
+1 0 0 1 54 343 Tm
+(InternNova Virtual Internship Program | Original OER Notes | Phase 4/4) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000002154 00000 n 
+0000002224 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+2299
+%%EOF

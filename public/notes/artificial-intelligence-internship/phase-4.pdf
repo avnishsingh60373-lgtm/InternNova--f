@@ -1,0 +1,106 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1822 >>
+stream
+BT
+/F2 10 Tf
+1 0 0 1 54 780 Tm
+(INTERNNOVA OPEN EDUCATIONAL NOTES) Tj
+/F2 15 Tf
+1 0 0 1 54 764 Tm
+(Artificial Intelligence Internship - Phase 4: Capstone Final Project &) Tj
+/F2 15 Tf
+1 0 0 1 54 743 Tm
+(Deployment) Tj
+/F2 11 Tf
+1 0 0 1 54 712 Tm
+(Phase Focus: LLMs) Tj
+/F1 10 Tf
+1 0 0 1 54 695 Tm
+(Watch either Hindi OR English curated lecture, study these notes, and submit) Tj
+/F1 10 Tf
+1 0 0 1 54 679 Tm
+(your GitHub repo.) Tj
+/F2 13 Tf
+1 0 0 1 54 651 Tm
+(1. Core Learning Objectives) Tj
+/F1 11 Tf
+1 0 0 1 54 632 Tm
+(- Master the core concepts and patterns of LLMs in Artificial Intelligence) Tj
+/F1 11 Tf
+1 0 0 1 54 615 Tm
+(Internship.) Tj
+/F1 11 Tf
+1 0 0 1 54 598 Tm
+(- Configure a clean, reproducible local development environment.) Tj
+/F1 11 Tf
+1 0 0 1 54 581 Tm
+(- Apply modular architecture, validation, and clean documentation.) Tj
+/F2 13 Tf
+1 0 0 1 54 552 Tm
+(2. Curated Video References) Tj
+/F1 10 Tf
+1 0 0 1 54 533 Tm
+(- English: Agentic AI   Complete Course for Beginners \(freeCodeCamp.org\)) Tj
+/F1 10 Tf
+1 0 0 1 54 517 Tm
+(https://www.youtube.com/watch?v=Zy7EXDONlTY) Tj
+/F1 10 Tf
+1 0 0 1 54 501 Tm
+(- Hindi:    FREE AI CLASS 2026 | 12 HOURS LIVE AI COURSE IN HINDI | Suman Mam |) Tj
+/F1 10 Tf
+1 0 0 1 54 485 Tm
+(Bharat AI Research Centre \(Catoon Don\)) Tj
+/F1 10 Tf
+1 0 0 1 54 469 Tm
+(https://www.youtube.com/watch?v=Vg7FPlKq44E) Tj
+/F2 13 Tf
+1 0 0 1 54 441 Tm
+(3. Phase 4 Project Deliverable) Tj
+/F1 11 Tf
+1 0 0 1 54 422 Tm
+(- Build a working LLMs project and push to a public GitHub repository with) Tj
+/F1 11 Tf
+1 0 0 1 54 405 Tm
+(README.md.) Tj
+/F1 11 Tf
+1 0 0 1 54 388 Tm
+(- Submit your GitHub URL in the InternNova User Portal to unlock your) Tj
+/F1 11 Tf
+1 0 0 1 54 371 Tm
+(Certificate.) Tj
+/F1 9 Tf
+1 0 0 1 54 338 Tm
+(InternNova Virtual Internship Program | Original OER Notes | Phase 4/4) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000002125 00000 n 
+0000002195 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+2270
+%%EOF

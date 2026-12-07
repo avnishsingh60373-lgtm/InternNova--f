@@ -1,0 +1,100 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1711 >>
+stream
+BT
+/F2 10 Tf
+1 0 0 1 54 780 Tm
+(INTERNNOVA OPEN EDUCATIONAL NOTES) Tj
+/F2 15 Tf
+1 0 0 1 54 764 Tm
+(Data Structures & Algorithms - Phase 2: Architecture & Core Tooling) Tj
+/F2 11 Tf
+1 0 0 1 54 733 Tm
+(Phase Focus: Trees) Tj
+/F1 10 Tf
+1 0 0 1 54 716 Tm
+(Watch either Hindi OR English curated lecture, study these notes, and submit) Tj
+/F1 10 Tf
+1 0 0 1 54 700 Tm
+(your GitHub repo.) Tj
+/F2 13 Tf
+1 0 0 1 54 672 Tm
+(1. Core Learning Objectives) Tj
+/F1 11 Tf
+1 0 0 1 54 653 Tm
+(- Master the core concepts and patterns of Trees in Data Structures &) Tj
+/F1 11 Tf
+1 0 0 1 54 636 Tm
+(Algorithms.) Tj
+/F1 11 Tf
+1 0 0 1 54 619 Tm
+(- Configure a clean, reproducible local development environment.) Tj
+/F1 11 Tf
+1 0 0 1 54 602 Tm
+(- Apply modular architecture, validation, and clean documentation.) Tj
+/F2 13 Tf
+1 0 0 1 54 573 Tm
+(2. Curated Video References) Tj
+/F1 10 Tf
+1 0 0 1 54 554 Tm
+(- English: Algorithms and Data Structures Tutorial - Full Course for Beginners) Tj
+/F1 10 Tf
+1 0 0 1 54 538 Tm
+(\(freeCodeCamp.org\)) Tj
+/F1 10 Tf
+1 0 0 1 54 522 Tm
+(https://www.youtube.com/watch?v=8hly31xKli0) Tj
+/F1 10 Tf
+1 0 0 1 54 506 Tm
+(- Hindi: Time Complexity and Big O Notation \(with notes\) \(CodeWithHarry\)) Tj
+/F1 10 Tf
+1 0 0 1 54 490 Tm
+(https://www.youtube.com/watch?v=vgSKOMsjLbc) Tj
+/F2 13 Tf
+1 0 0 1 54 462 Tm
+(3. Phase 2 Project Deliverable) Tj
+/F1 11 Tf
+1 0 0 1 54 443 Tm
+(- Build a working Trees project and push to a public GitHub repository with) Tj
+/F1 11 Tf
+1 0 0 1 54 426 Tm
+(README.md.) Tj
+/F1 11 Tf
+1 0 0 1 54 409 Tm
+(- Submit your GitHub URL in the InternNova User Portal to unlock Phase 3.) Tj
+/F1 9 Tf
+1 0 0 1 54 376 Tm
+(InternNova Virtual Internship Program | Original OER Notes | Phase 2/4) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000002014 00000 n 
+0000002084 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+2159
+%%EOF
